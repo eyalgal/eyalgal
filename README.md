@@ -9,8 +9,12 @@ I ended up building it. These are the ones I've cleaned up enough to share.
 ## Home Assistant projects
 
 **[simple-timer-card](https://github.com/eyalgal/simple-timer-card)** [![Release](https://img.shields.io/github/v/release/eyalgal/simple-timer-card?style=flat&logo=github)](https://github.com/eyalgal/simple-timer-card/releases) [![Downloads](https://img.shields.io/github/downloads/eyalgal/simple-timer-card/total.svg)](https://github.com/eyalgal/simple-timer-card/releases)  
-A timer card with a few display modes and optional MQTT sync so timers stay
-in step across devices.
+A Home Assistant card for native, voice, Alexa, Google Home, and custom timers,
+with flexible displays and optional MQTT or companion-integration storage.
+
+**[simple-timer-card-integration](https://github.com/eyalgal/simple-timer-card-integration)** [![Release](https://img.shields.io/github/v/release/eyalgal/simple-timer-card-integration?style=flat&logo=github)](https://github.com/eyalgal/simple-timer-card-integration/releases) [![Downloads](https://img.shields.io/github/downloads/eyalgal/simple-timer-card-integration/total.svg)](https://github.com/eyalgal/simple-timer-card-integration/releases)  
+The card's optional companion for server-side timers that sync across devices,
+survive restarts, and run actions or announcements when they finish.
 
 **[album_slideshow](https://github.com/eyalgal/album_slideshow)** [![Release](https://img.shields.io/github/v/release/eyalgal/album_slideshow?style=flat&logo=github)](https://github.com/eyalgal/album_slideshow/releases) [![Downloads](https://img.shields.io/github/downloads/eyalgal/album_slideshow/total.svg)](https://github.com/eyalgal/album_slideshow/releases)  
 A customizable photo slideshow integration supporting Immich, iCloud Photos,
