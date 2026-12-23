@@ -12,5 +12,3 @@ I build things for [Home Assistant](https://www.home-assistant.io), the open sou
 </p>
 
 I build all of these with AI so I can focus on the product side: solving the problem and making it easy to use.
-
-[LinkedIn](https://www.linkedin.com/in/eyalgal)
