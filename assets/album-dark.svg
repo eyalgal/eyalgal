@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 270" width="400" height="270" role="img" aria-label="Album Slideshow. Family photos on the wall tablet, from 10 different sources.">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;fill:#f0f6fc}
+.m{fill:#9198a1}
+.two{animation:f 12s ease-in-out infinite}@keyframes f{0%,40%{opacity:0}50%,90%{opacity:1}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><clipPath id="c"><path d="M1 169V17A16 16 0 0 1 17 1H383A16 16 0 0 1 399 17V169Z"/></clipPath></defs>
+<rect x="1" y="1" width="398" height="268" rx="16" fill="#161b22"/>
+<g clip-path="url(#c)"><rect width="400" height="169" fill="#0d1117"/><defs><linearGradient id="d" x2="0" y2="1"><stop stop-color="#74b9e8"/><stop offset="1" stop-color="#f6dcc0"/></linearGradient>
+<linearGradient id="n" x2="0" y2="1"><stop stop-color="#1b2150"/><stop offset="1" stop-color="#c8687a"/></linearGradient>
+<linearGradient id="k" x2="0" y2="1"><stop stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></linearGradient></defs>
+<g><rect width="400" height="170" fill="url(#d)"/><circle cx="305" cy="45" r="17" fill="#fff3c4"/>
+<path d="M0 122L70 62 118 98 190 34 262 104 316 70 400 126V170H0z" fill="#6d88a3"/><path d="M190 34l-26 23 16-3 9 10 12-9 14 3z" fill="#fff"/>
+<path d="M0 146Q90 112 190 138T400 128V170H0z" fill="#3f6b52"/></g>
+<g class="two"><rect width="400" height="170" fill="url(#n)"/><circle cx="285" cy="100" r="26" fill="#ffd9a0"/>
+<rect y="112" width="400" height="58" fill="#33406e"/><path d="M262 120h46M254 130h62M266 140h38" stroke="#ffd9a0" stroke-width="3" stroke-linecap="round" opacity=".75"/>
+<path d="M0 170V126Q60 110 120 134T230 170z" fill="#1d2444"/></g>
+<rect y="70" width="400" height="100" fill="url(#k)"/>
+<text x="22" y="112" font-size="14" font-weight="600" style="fill:#fff">Fri, Dec 18</text>
+<text x="20" y="152" font-size="42" font-weight="650" style="fill:#fff">7:30</text>
+<g stroke="#ffc83d" stroke-width="2.4" stroke-linecap="round"><path d="M147 128v-4.500" transform="rotate(0 147 137)"/><path d="M147 128v-4.500" transform="rotate(45 147 137)"/><path d="M147 128v-4.500" transform="rotate(90 147 137)"/><path d="M147 128v-4.500" transform="rotate(135 147 137)"/><path d="M147 128v-4.500" transform="rotate(180 147 137)"/><path d="M147 128v-4.500" transform="rotate(225 147 137)"/><path d="M147 128v-4.500" transform="rotate(270 147 137)"/><path d="M147 128v-4.500" transform="rotate(315 147 137)"/></g><circle cx="147" cy="137" r="6.500" fill="#ffc83d"/>
+<text x="166" y="143.500" font-size="19" font-weight="600" style="fill:#fff">71°</text>
+<text x="380" y="152" font-size="12" text-anchor="end" style="fill:#fff">Yosemite · 3 years ago</text></g>
+<rect x="1" y="1" width="398" height="268" rx="16" fill="none" stroke="#30363d" stroke-width="1.5"/>
+<text x="22" y="202" font-size="19" font-weight="650">Album Slideshow</text>
+<text x="22" y="227" font-size="15" class="m">Family photos on the wall tablet,</text>
+<text x="22" y="248" font-size="15" class="m">from 10 different sources.</text>
+</svg>
